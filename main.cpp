@@ -9,7 +9,11 @@ const int MAX_USB = 26;
 
 /* run this program using the console pauser or add your own getch, system("pause") or input loop */
 
+
 int main(int argc, char** argv) {
+	
+	detectarUSB();
+	/*
 	menuInicial();
 	
 	string anteriores[MAX_USB];
@@ -48,6 +52,6 @@ int main(int argc, char** argv) {
             anteriores[i] = actuales[i];
         }
     }
-	
+	*/
 	return 0;
 }

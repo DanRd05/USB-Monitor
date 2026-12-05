@@ -1,9 +1,19 @@
 bin/
 obj/
-*.exe
+# Archivos objeto y ejecutables
 *.o
-*.a
-*.depend
+*.obj
+*.exe
+
+# Archivos temporales de Dev-C++
 *.layout
-*.log
-*.user
+*.gch
+
+# Archivos temporales y de respaldo
+*.bak
+*.tmp
+
+# Archivos de compilación
+*.dll
+*.a
+*.lib
