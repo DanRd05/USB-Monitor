@@ -5,8 +5,6 @@
 
 using namespace std;
 
-const int MAX_USB = 26;
-
 /* run this program using the console pauser or add your own getch, system("pause") or input loop */
 
 

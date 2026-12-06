@@ -17,3 +17,6 @@ obj/
 *.dll
 *.a
 *.lib
+*.log
+*.user
+Makefile.win
