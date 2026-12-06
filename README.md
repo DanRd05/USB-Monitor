@@ -9,6 +9,6 @@ Miembros del equipo:
 
 🦊Jaimez Radillo Angel Daniel
 
-👾👻🐮🦄🦙🐣🦠🦖🧚‍♀️☝️🤓Valencia Barragán Camila (camiluche y disque lider del proyecto)
+🦄Valencia Barragán Camila (camiluche y disque lider del proyecto)
 
 
