@@ -7,8 +7,8 @@ Miembros del equipo:
 
 🖤Cortes Trujillo Christian Yael
 
-🐣Jaimez Radillo Angel Daniel
+🦊Jaimez Radillo Angel Daniel
 
-🦖Valencia Barragán Camila (camiluche y disque lider del proyecto)
+👾👻🐮🦄🦙🐣🦠🦖🧚‍♀️☝️🤓Valencia Barragán Camila (camiluche y disque lider del proyecto)
 
 
